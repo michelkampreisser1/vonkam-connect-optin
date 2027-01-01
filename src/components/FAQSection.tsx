@@ -1,11 +1,6 @@
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+import { ChevronDown } from "lucide-react";
 
-const faqs = [
+export const faqs = [
   {
     q: "Is it too late if I already have an auction date?",
     a: "Not always — but you must act immediately. In Florida, a short sale or deed-in-lieu can potentially delay or cancel a sale if the lender agrees before the auction occurs.",
@@ -48,22 +43,18 @@ const FAQSection = () => (
         </p>
       </div>
       <div className="max-w-3xl mx-auto">
-        <Accordion type="single" collapsible className="space-y-3">
-          {faqs.map((faq, i) => (
-            <AccordionItem
-              key={i}
-              value={`faq-${i}`}
-              className="bg-card border border-border rounded-xl px-6 data-[state=open]:shadow-md transition-shadow"
-            >
-              <AccordionTrigger className="text-left font-heading font-semibold text-foreground hover:no-underline py-5">
+        {/* Native <details>: the answers are in the HTML, so search engines read them. */}
+        <div className="space-y-3">
+          {faqs.map((faq) => (
+            <details key={faq.q} className="group bg-card border border-border rounded-xl px-6 open:shadow-md transition-shadow">
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-heading font-semibold text-foreground [&::-webkit-details-marker]:hidden">
                 {faq.q}
-              </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground font-body leading-relaxed pb-5">
-                {faq.a}
-              </AccordionContent>
-            </AccordionItem>
+                <ChevronDown className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180" />
+              </summary>
+              <p className="text-muted-foreground font-body leading-relaxed pb-5">{faq.a}</p>
+            </details>
           ))}
-        </Accordion>
+        </div>
       </div>
     </div>
   </section>

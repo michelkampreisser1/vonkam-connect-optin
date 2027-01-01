@@ -1,4 +1,6 @@
 {
+  "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
     {
       "source": "/tech-apply",
@@ -25,6 +27,5 @@
       "destination": "https://vonkamhomeservices.com/crm/:path*",
       "permanent": true
     }
-  ],
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  ]
 }
