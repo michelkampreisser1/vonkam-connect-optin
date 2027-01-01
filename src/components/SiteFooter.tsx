@@ -26,10 +26,10 @@ const SiteFooter = () => (
         <div>
           <h4 className="font-heading font-semibold text-white text-sm mb-4">Navigation</h4>
           <ul className="space-y-2.5 text-sm font-body">
-            <li><a href="#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
-            <li><a href="#services" className="hover:text-white transition-colors">Services</a></li>
-            <li><a href="#faq" className="hover:text-white transition-colors">FAQ</a></li>
-            <li><a href="#get-help" className="hover:text-white transition-colors">Contact</a></li>
+            <li><a href="/#how-it-works" className="hover:text-white transition-colors">How It Works</a></li>
+            <li><a href="/#services" className="hover:text-white transition-colors">Services</a></li>
+            <li><a href="/#faq" className="hover:text-white transition-colors">FAQ</a></li>
+            <li><a href="/#get-help" className="hover:text-white transition-colors">Contact</a></li>
           </ul>
         </div>
 
@@ -38,7 +38,7 @@ const SiteFooter = () => (
           <ul className="space-y-2.5 text-sm font-body">
             <li><Link to="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link></li>
             <li><Link to="/terms" className="hover:text-white transition-colors">Terms &amp; Conditions</Link></li>
-            <li><a href="#get-help" className="hover:text-white transition-colors">Contact</a></li>
+            <li><a href="/#get-help" className="hover:text-white transition-colors">Contact</a></li>
           </ul>
         </div>
       </div>
